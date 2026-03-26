@@ -4,6 +4,14 @@ A CLI tool that generates app icons for all platforms from a single 1024x1024 PN
 
 ## Install
 
+### Homebrew
+
+```bash
+brew install febriliankr/tap/app-icon-generator
+```
+
+### Go
+
 ```bash
 go install github.com/febriliankr/app-icon-generator@latest
 ```
